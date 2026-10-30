@@ -12,9 +12,9 @@ Project topic and description to be determined.
 
 ## Project Team
 
-- [Anthony Feaster II](https://github.com/anthonyfeaster)
 - [Daniel Bertino](https://github.com/Danny4w)
 - [Sahana Chandran](https://github.com/sahanachandran)
+- [Anthony Feaster II](https://github.com/anthonyfeaster)
 
 ## Repository Structure
 
