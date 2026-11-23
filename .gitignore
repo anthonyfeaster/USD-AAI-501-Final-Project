@@ -24,3 +24,7 @@ dist/
 .eggs/
 *.egg
 MANIFEST
+
+# Downloaded and generated datasets
+/data/*
+!/data/.gitkeep
