@@ -1,6 +1,6 @@
 # Bay Wheels | Hourly Bike Rental Forecasting
 
-Where will riders need bikes in the next hour, and which stations may need bikes moved in or out? This project uses roughly 3.5 million Bay Wheels trips from May through October 2026 to forecast hourly rentals at individual stations and examine how bikes move across the San Francisco Bay Area. The forecasts estimate how many rentals to expect, while the trip-flow analysis shows which stations consistently gain or lose bikes throughout the day.
+Where will riders need bikes in the next hour, and which stations may need bikes moved in or out? This project uses roughly 3.5 million Bay Wheels trips from May through October 2026 to forecast hourly rentals at individual stations across the San Francisco Bay Area. The interactive dashboard compares arrivals and departures by station and uses forecast departures alongside recent arrivals to highlight potential rebalancing priorities.
 
 **[Explore the interactive Streamlit dashboard](https://baywheels-ridership.streamlit.app)** for ridership patterns, station maps, and hourly forecasts.
 
