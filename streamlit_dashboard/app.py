@@ -67,7 +67,12 @@ def load_trips(path, version):
     cols = ['started_at', 'ended_at', 'duration_min', 'member_casual', 'rideable_type', 'start_station_id', 'end_station_id', 'start_station_name', 'end_station_name', 'start_lat', 'start_lng', 'end_lat', 'end_lng']
 
     def read(f):
-        return pd.read_csv(f, usecols=lambda c: c in cols, dtype={'start_station_id': str, 'end_station_id': str})
+        return pd.read_csv(
+            f,
+            usecols=lambda c: c in cols,
+            dtype={'start_station_id': str, 'end_station_id': str},
+            nrows=50_000  # Temporary diagnostic test
+        )
     if path.suffix.lower() == '.zip':
         with ZipFile(path) as z:
             member = next(n for n in z.namelist() if Path(n).name == 'baywheels_clean.csv' and not n.startswith('__MACOSX/'))
