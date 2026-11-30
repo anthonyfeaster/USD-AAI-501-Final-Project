@@ -70,8 +70,20 @@ def load_trips(path, version):
         return pd.read_csv(
             f,
             usecols=lambda c: c in cols,
-            dtype={'start_station_id': str, 'end_station_id': str},
-            nrows=50_000  # Temporary diagnostic test
+            dtype={
+                'start_station_id': 'category',
+                'end_station_id': 'category',
+                'start_station_name': 'category',
+                'end_station_name': 'category',
+                'member_casual': 'category',
+                'rideable_type': 'category',
+                'duration_min': 'float32',
+                'start_lat': 'float32',
+                'start_lng': 'float32',
+                'end_lat': 'float32',
+                'end_lng': 'float32'
+            },
+            parse_dates=['started_at', 'ended_at']
         )
     if path.suffix.lower() == '.zip':
         with ZipFile(path) as z:
@@ -88,7 +100,7 @@ def load_trips(path, version):
     df['date'] = df.started_at.dt.normalize()
     df['hour'] = df.started_at.dt.hour.astype('int8')
     df['dow'] = df.started_at.dt.dayofweek.astype('int8')
-    df['month'] = df.started_at.dt.to_period('M').astype(str)
+    df['month'] = df.started_at.dt.to_period('M').astype(str).astype('category')
     for c in ['start_station_id', 'end_station_id', 'member_casual', 'rideable_type', 'start_station_name', 'end_station_name']:
         if c in df:
             df[c] = df[c].astype('category')
