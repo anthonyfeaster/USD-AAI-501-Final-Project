@@ -4,7 +4,7 @@ Where will riders need bikes in the next hour, and which stations may need bikes
 
 The interactive Streamlit dashboard lets you compare ridership across times and locations, see where trips start and end, and view station-level forecasts. It also compares expected departures with recent arrivals to flag stations that may benefit from rebalancing.
 
-**[Launch the Bay Wheels Dashboard →](https://baywheels-ridership.streamlit.app)** to explore ridership patterns and hourly demand across the Bay Area.
+**[Launch the Bay Wheels Dashboard →](https://baywheels-ridership.streamlit.app)** to explore more.
 
 <img width="1457" height="837" alt="streamlit" src="https://github.com/user-attachments/assets/4c18042c-1a53-46bb-b7e1-b7e07e75a562" />
 
