@@ -6,15 +6,25 @@ Where will riders need bikes in the next hour, and which stations may need bikes
 
 <img width="1457" height="837" alt="streamlit" src="https://github.com/user-attachments/assets/4c18042c-1a53-46bb-b7e1-b7e07e75a562" />
 
-
 ## Methodology
 
-1. **Prepare the data.** Clean the [Lyft Bay Wheels trip records](https://www.lyft.com/bikes/bay-wheels/system-data) and aggregate rentals by departure station and hour. Include hours with zero recorded rentals during each station’s observed activity period.
-2. **Explore ridership patterns.** Examine how rental activity varies by hour, weekday, month, and station.
-3. **Engineer forecasting features.** Use calendar features and rental counts from 1, 24, and 168 hours earlier to forecast the next hour. Recorded rentals serve as a proxy for demand.
-4. **Compare models.** Train Linear Regression, Random Forest, and histogram-based Gradient Boosting. Compare them with a baseline that uses historical averages for the same station, weekday, and hour.
-5. **Evaluate chronologically.** Train on May–August data and use September validation MAE to select a machine-learning model. Refit the selected model on May–September data and evaluate it against the baseline on held-out October data using MAE, RMSE, and R².
+We use [Lyft Bay Wheels trip data](https://www.lyft.com/bikes/bay-wheels/system-data) from May through October 2026 to forecast next-hour rentals at each departure station. Recorded rentals serve as a proxy for demand.
 
+| Step | Approach |
+| :--- | :--- |
+| Data cleaning and preparation | Clean the raw trip records and aggregate rentals by departure station and hour. Include zero-rental hours within each station’s observed activity period. | 
+| Exploratory analysis | Examine ridership by hour, weekday, month, and station to uncover patterns in the data. |
+| Feature engineering | Use calendar features and rental counts from 1, 24, and 168 hours earlier. |
+| Modeling | Train Linear Regression, Random Forest, and Histogram-Based Gradient Boosting. The baseline averages historical rentals for the same station, weekday, and hour. |
+
+**Chronological evaluation**
+
+| Period | Use |
+| :--- | :--- |
+| May–August | Train the candidate models. |
+| September | Select the model with the lowest validation MAE. |
+| May–September | Refit the selected model. |
+| October | Compare the refitted model with the baseline using MAE, RMSE, and R². |
 ## Repository structure
 
 | Path | Contents |
