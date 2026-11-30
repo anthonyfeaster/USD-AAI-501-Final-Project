@@ -7,8 +7,10 @@
 **Team:** Team 4
 
 ## Project Overview
-
-Project topic and description to be determined.
+This project looks at Bay Wheels bike rentals in the San Francisco Bay Area from May to
+October 2026. We cleaned about 3.5 million rides, explored the data to find patterns, and
+built models to predict how many bikes will be rented each hour. Results are shown in a
+Streamlit dashboard: https://baywheels-ridership.streamlit.app
 
 ## Project Team
 
