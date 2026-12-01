@@ -31,9 +31,7 @@ The interactive dashboard brings historical ridership and demand forecasts toget
 
 [![Launch Dashboard](https://img.shields.io/badge/Launch_Interactive_Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://baywheels-ridership.streamlit.app)
 
-<!-- Uncomment after uploading the dashboard screenshot.
-![Bay Wheels Interactive Dashboard](figures/dashboard_preview.png)
--->
+<img width="1457" height="837" alt="streamlit" src="https://github.com/user-attachments/assets/391b3bd2-3775-4e48-843c-93d5f6de545f" />
 
 ---
 
